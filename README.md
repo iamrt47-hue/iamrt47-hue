@@ -9,6 +9,7 @@
 | Repository | Focus & Stack |
 | :--- | :--- |
 | **[woven-mqtt-security-lab](https://github.com)** | Smart-city V2X MQTT broker simulation, `tcpdump` sniffing, ACL hardening & TLS 8883 (`Python`, `Mosquitto`, `Rocky Linux`) |
+| **[woven-cyber-ops](https://github.com)** | Split-screen Acid-Jade `tmux` Red/Blue HUD chaining `Nmap`, `ffuf`, `Nuclei`, `SQLMap`, `John`, & `Metasploit` with live `Netdata` alerts |
 | **[shinkansen-ghost](https://github.com)** | Critical transit infrastructure reconnaissance and offensive attack simulation |
 | **[shibuya-airwave-ghost](https://github.com)** | Wireless auditing, packet capture, and RF security testing |
 | **[kage-telemetry](https://github.com)** | Real-time telemetry observability, metrics collection, and anomaly alerting |
